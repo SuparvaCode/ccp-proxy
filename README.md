@@ -53,7 +53,7 @@ You point your client at `http://127.0.0.1:8082` instead of Anthropic's servers,
 
 ## Requirements
 
-- **Node.js v18+** — [nodejs.org](https://nodejs.org/)
+- **Node.js v20+** (the locked AWS SDK dependencies require Node.js 20 or newer) — [nodejs.org](https://nodejs.org/)
 - No other global dependencies required
 
 ---

@@ -63,7 +63,7 @@ if ($nodeCmd) {
 } else {
     FAIL "Node.js not found."
     Write-Host ""
-    Write-Host "  Please install Node.js v18+ from: https://nodejs.org/" -ForegroundColor Yellow
+    Write-Host "  Please install Node.js v20+ from: https://nodejs.org/" -ForegroundColor Yellow
     Write-Host "  On Windows you can also run:  winget install OpenJS.NodeJS" -ForegroundColor Yellow
     Write-Host ""
     Write-Host "  After installing, open a new terminal and run the installer again." -ForegroundColor Yellow
