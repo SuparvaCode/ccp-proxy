@@ -41,7 +41,7 @@ if command -v node >/dev/null 2>&1; then
     echo -e "        ${GREEN}✔ Node.js ${NODE_VER} found${NC}"
 else
     echo -e "        ${RED}✘ Node.js not found.${NC}"
-    echo -e "  Please install Node.js v18+ from: ${CYAN}https://nodejs.org/${NC}"
+    echo -e "  Please install Node.js v20+ from: ${CYAN}https://nodejs.org/${NC}"
     echo -e "  macOS:  ${CYAN}brew install node${NC}"
     echo -e "  Ubuntu: ${CYAN}sudo apt install nodejs npm${NC}"
     exit 1
